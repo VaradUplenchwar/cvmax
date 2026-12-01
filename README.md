@@ -1,4 +1,6 @@
-# CVMax — Self Help for Landing Your Job
+# CVMax — Self-Help for Landing Your Job
+![Profile Views](https://komarev.com)
+
 
 **CVMax** is a fast, privacy-first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser.
 
