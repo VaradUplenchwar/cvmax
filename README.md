@@ -6,7 +6,7 @@
 
 
 
-**CVMax** is a fast, privacy-first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser.
+**CVMax** is a fast, privacy first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser locally.
 
 🌐 **Try it live:** **[cvmax.vercel.app](https://cvmax.vercel.app)** — No sign-up required.
 
@@ -17,7 +17,7 @@
 
 - **Client-Side Resume Parsing:** Upload and extract content from both **PDF**,**DOCX** or **TXT** resume files directly in your browser.
 - **Resume Analysis & Validation:** Checks resume structure, formatting, and content readiness to help you stand out.
-- **Privacy-First Architecture:** All file parsing and data storage happen locally in your browser (`localStorage`)—your resume is never uploaded to an external server.
+- **Privacy-First Architecture:** All file parsing and data storage happen locally in your browser, Your resume is never uploaded to an external server.
 - **Instant & Responsive UI:** Built with React, TypeScript, and Tailwind CSS for a clean, distraction-free workflow on desktop and mobile.
 
 ---
