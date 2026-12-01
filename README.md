@@ -1,5 +1,8 @@
 # CVMax — Self-Help for Landing Your Job
-![Visitors](https://laobi.icu)
+[![Live Demo](https://shields.io)](https://vercel.app)
+![GitHub repo size](https://shields.io)
+![GitHub last commit](https://shields.io)
+
 
 
 
