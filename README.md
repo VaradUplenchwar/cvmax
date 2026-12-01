@@ -1,8 +1,9 @@
-# CVMax — Self-Help for Landing Your Job
+# CVMax — Self Help for Landing Your Job
 
 **CVMax** is a fast, privacy-first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser.
 
-🌐 **Live Demo:** https://cvmax.vercel.app
+🌐 **Try it live:** **[cvmax.vercel.app](https://cvmax.vercel.app)** — No sign-up required.
+
 
 ---
 
