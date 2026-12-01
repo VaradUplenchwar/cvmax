@@ -2,7 +2,7 @@
 
 **CVMax** is a fast, privacy-first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser.
 
-🌐 **Live Demo:** [cvmax.vercel.app](https://vercel.app)
+🌐 **Live Demo:** https://cvmax.vercel.app
 
 ---
 
