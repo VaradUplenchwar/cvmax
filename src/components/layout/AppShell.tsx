@@ -163,13 +163,16 @@ export function AppShell({
               your resume to a server.
             </span>
           </div>
-          <button
-            type="button"
-            onClick={onOpenMethodology}
-            className="text-indigo-600 hover:text-indigo-700 font-medium whitespace-nowrap focus:outline-none focus:underline"
-          >
-            Methodology &amp; Disclaimers
-          </button>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <button
+              type="button"
+              onClick={onOpenMethodology}
+              className="text-indigo-600 hover:text-indigo-700 font-medium whitespace-nowrap focus:outline-none focus:underline"
+            >
+              Methodology &amp; Disclaimers
+            </button>
+            <span className="whitespace-nowrap">Made by Varad Uplenchwar © 2026</span>
+          </div>
         </div>
       </footer>
     </div>
