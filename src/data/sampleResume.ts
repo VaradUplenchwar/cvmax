@@ -1,13 +1,13 @@
-export const SAMPLE_RESUME_FILE_NAME = 'Aarav_Mehta_CS_Resume.txt';
+export const SAMPLE_RESUME_FILE_NAME = 'Joe_Smith_CS_Resume.txt';
 
-export const SAMPLE_RESUME_TEXT = `Aarav Mehta
-aarav.mehta@example.edu | +91 98765 43210 | github.com/aaravmehta | linkedin.com/in/aaravmehta
+export const SAMPLE_RESUME_TEXT = `Joe Smith
+joe.smith@example.edu | +91 98765 43210 | github.com/joesmith | linkedin.com/in/joesmith
 
 Summary
 Computer Science undergraduate focused on building clean, responsive web applications with React and JavaScript. Seeking an entry-level Frontend or Software Engineering role.
 
 Education
-B.Tech in Computer Science and Engineering — National Institute of Technology (2022 - 2026)
+B.Tech in Computer Science and Engineering — National College (2022 - 2026)
 Relevant Coursework: Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks
 
 Technical Skills
