@@ -87,7 +87,7 @@ export function DashboardPage({
           </div>
 
           <h1 className="mt-4 text-3xl sm:text-4xl font-semibold tracking-tight text-gray-900">
-            CVMax
+            Vitaegrid
           </h1>
           <p className="mt-1 text-lg sm:text-xl font-medium text-gray-700">
             Self-help for landing your job.

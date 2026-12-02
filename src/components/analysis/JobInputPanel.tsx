@@ -37,7 +37,7 @@ export function JobInputPanel({
         <div>
           <h2 className="text-sm font-semibold text-gray-900">2. Target Job Description</h2>
           <p className="text-xs text-gray-500 mt-0.5">
-            Paste the full posting so CVMax can extract weighted requirements and skills.
+            Paste the full posting so Vitaegrid can extract weighted requirements and skills.
           </p>
         </div>
         <button

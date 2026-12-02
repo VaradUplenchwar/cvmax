@@ -1,4 +1,4 @@
-# CVMax — Self-Help for Landing Your Job
+# Vitaegrid — Self-Help for Landing Your Job
 [![Live Demo](https://shields.io)](https://vercel.app)
 ![GitHub repo size](https://shields.io)
 ![GitHub last commit](https://shields.io)
@@ -6,7 +6,7 @@
 
 
 
-**CVMax** is a fast, privacy first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser locally.
+**Vitaegrid** is a fast, privacy first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser locally.
 
 🌐 **Try it live:** **[cvmax.vercel.app](https://cvmax.vercel.app)** — No sign-up required.
 
@@ -33,12 +33,12 @@
 
 ## 🚀 Getting Started Locally
 
-Follow these steps to run **CVMax** on your local machine:
+Follow these steps to run **Vitaegrid** on your local machine:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com
-   cd cvmax
+   git clone https://github.com/VaradUplenchwar/vitaegrid.git
+   cd vitaegrid
    ```
 
 2. **Install dependencies**
@@ -58,7 +58,7 @@ Follow these steps to run **CVMax** on your local machine:
 ## 📂 Project Structure
 
 ```text
-cvmax/
+vitaegrid/
 ├── src/
 │   ├── components/  # Reusable UI components
 │   ├── data/        # Sample resume data and constants

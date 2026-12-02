@@ -68,7 +68,7 @@ export function AppShell({
               </span>
               <span className="flex items-baseline gap-2">
                 <span className="text-sm font-semibold tracking-tight text-gray-900">
-                  CVMax
+                  Vitaegrid
                 </span>
                 <span className="hidden lg:inline text-xs text-gray-400 whitespace-nowrap">
                   Application Analyzer
@@ -159,7 +159,7 @@ export function AppShell({
           <div className="flex items-center gap-2">
             <Lock className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
             <span>
-              Your resume and analysis are processed locally in your browser. CVMax does not upload
+              Your resume and analysis are processed locally in your browser. Vitaegrid does not upload
               your resume to a server.
             </span>
           </div>

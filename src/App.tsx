@@ -125,7 +125,7 @@ export function App() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       pushToast(
         isSample
-          ? 'Generated sample analysis using the CVMax engine'
+          ? 'Generated sample analysis using the Vitaegrid engine'
           : `Analysis complete: ${result.matchScore}% alignment`,
         'success',
       );

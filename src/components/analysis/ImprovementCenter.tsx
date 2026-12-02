@@ -41,7 +41,7 @@ export function ImprovementCenter({
         </div>
         <p className="mt-1 text-xs text-gray-500">
           Tailored improvements grounded strictly in your resume text and this job description.
-          CVMax never fabricates metrics, skills, or experience.
+          Vitaegrid never fabricates metrics, skills, or experience.
         </p>
       </div>
 

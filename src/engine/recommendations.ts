@@ -156,7 +156,7 @@ export function generateRecommendations(
       id: 'rec-p3-sections',
       tier: 'priority_3',
       title: 'Add clear Projects or Experience section headings',
-      detail: 'CVMax could not detect distinct Experience or Projects headings. Using clear standard headings helps both human reviewers and automated parsers locate your proof of work quickly.',
+      detail: 'Vitaegrid could not detect distinct Experience or Projects headings. Using clear standard headings helps both human reviewers and automated parsers locate your proof of work quickly.',
       actionType: 'presentation',
     });
   }

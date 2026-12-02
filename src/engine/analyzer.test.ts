@@ -23,7 +23,7 @@ function analyzeTexts(resumeText: string, jdText: string, title = 'Software Engi
   });
 }
 
-describe('CVMax Analysis Engine', () => {
+describe('Vitaegrid Analysis Engine', () => {
   it('1. matches exact skills accurately', () => {
     const res = analyzeTexts(
       `Skills\nPython, Docker, Git\nProjects\nBuilt automated data pipelines with Python and Docker.`,

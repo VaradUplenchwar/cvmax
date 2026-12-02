@@ -37,7 +37,7 @@ export function HowScoringWorksModal({
               id="scoring-modal-title"
               className="text-lg font-semibold text-gray-900"
             >
-              How CVMax Scoring Works
+              How Vitaegrid Scoring Works
             </h2>
             <p className="mt-1 text-sm text-gray-500">
               Transparent, deterministic matching executed locally in your browser.
@@ -121,7 +121,7 @@ export function HowScoringWorksModal({
             <Info className="h-4 w-4 text-indigo-600 shrink-0 mt-0.5" />
             <div>
               <p className="font-medium">
-                CVMax estimates requirement alignment based on the information present in your
+                Vitaegrid estimates requirement alignment based on the information present in your
                 resume. It cannot predict hiring decisions.
               </p>
               <p className="mt-1 text-indigo-800/90">
@@ -134,7 +134,7 @@ export function HowScoringWorksModal({
           <div className="flex items-center gap-2 text-xs text-gray-500 pt-1">
             <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0" />
             <span>
-              Your resume and analysis are processed locally in your browser. CVMax does not upload
+              Your resume and analysis are processed locally in your browser. Vitaegrid does not upload
               your resume to a server.
             </span>
           </div>

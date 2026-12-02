@@ -128,7 +128,7 @@ export function ResultsPage({
               <div className="flex items-start gap-2 rounded-lg border border-gray-200 bg-gray-50/80 px-3 py-2 text-xs text-gray-600">
                 <Info className="h-3.5 w-3.5 text-gray-400 shrink-0 mt-0.5" />
                 <span>
-                  CVMax estimates requirement alignment based on the information present in your
+                  Vitaegrid estimates requirement alignment based on the information present in your
                   resume. It cannot predict hiring decisions.
                 </span>
               </div>
