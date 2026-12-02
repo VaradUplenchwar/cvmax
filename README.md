@@ -8,7 +8,7 @@
 
 **Vitaegrid** is a fast, privacy first web application designed to help job seekers analyze, validate, and optimize their resumes directly in the browser locally.
 
-🌐 **Try it live:** **[cvmax.vercel.app](https://cvmax.vercel.app)** — No sign-up required.
+🌐 **Try it live:** **[vitaegrid.vercel.app](https://vitaegrid.vercel.app)** — No sign-up required.
 
 
 ---
